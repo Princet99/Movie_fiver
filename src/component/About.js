@@ -6,7 +6,7 @@ const About = () => {
     <>
       <div className="body">
         <p>
-          This is development Project Made By Prince Thakur <br />
+          This is development Project Made By PAWAN BAGHEL<br />
           Working on Responsiveness across all devices<br />
           Working on Advanced Search functionality
         </p>
